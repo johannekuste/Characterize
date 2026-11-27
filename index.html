@@ -1,14 +1,54 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
     <meta charset="UTF-8" />
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0" />
     <title>Characterize</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="%BASE_URL%favicon.svg"
+    />
   </head>
   <body>
-    <main id="app"></main>
+    <header>
+      <h1>Characterize</h1>
+
+      <nav aria-label="Character controls">
+        <button>New character</button>
+        <button>Save</button>
+        <button>Print</button>
+      </nav>
+    </header>
+
+    <main>
+      <article aria-labelledby="sheet-title">
+        <h2 id="sheet-title">Character Sheet</h2>
+
+        <section aria-labelledby="identity-title">
+          <h3 id="identity-title">Identity</h3>
+        </section>
+
+        <section aria-labelledby="attributes-title">
+          <h3 id="attributes-title">Attributes</h3>
+        </section>
+
+        <section aria-labelledby="skills-title">
+          <h3 id="skills-title">Skills</h3>
+        </section>
+
+        <section aria-labelledby="statistics-title">
+          <h3 id="statistics-title">Derived Statistics</h3>
+        </section>
+      </article>
+
+      <aside aria-labelledby="notices-title">
+        <h2 id="notices-title"></h2>
+        <p>No changes to report.</p>
+      </aside>
+    </main>
+    
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
