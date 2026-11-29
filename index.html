@@ -25,90 +25,181 @@
     <main>
       <article aria-labelledby="sheet-title">
         <h2 id="sheet-title">Character Sheet</h2>
+        <form id="character-form">
+          <section aria-labelledby="identity-title">
+            <h3 id="identity-title">Identity</h3>
+              <div>
+                <label for="character-name">Name</label>
+                <input
+                  id="character-name"
+                  name="characterName"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
 
-        <section aria-labelledby="identity-title">
-          <h3 id="identity-title">Identity</h3>
+              <div>
+                <label for="character-player">Player</label>
+                <input
+                  id="character-player"
+                  name="player"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
 
-          <form id="character-form">
-            <div>
-              <label for="character-name">Name</label>
-              <input
-                id="character-name"
-                name="characterName"
-                type="text"
-                maxlength="100"
-                autocomplete="off"
-              />
-            </div>
+              <div>
+                <label for="character-concept">Concept</label>
+                <input
+                  id="character-concept"
+                  name="concept"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
 
-            <div>
-              <label for="character-player">Player</label>
-              <input
-                id="character-player"
-                name="player"
-                type="text"
-                maxlength="100"
-                autocomplete="off"
-              />
-            </div>
+              <div>
+                <label for="character-virtue">Virtue</label>
+                <input
+                  id="character-virtue"
+                  name="virtue"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
 
-            <div>
-              <label for="character-concept">Concept</label>
-              <input
-                id="character-concept"
-                name="concept"
-                type="text"
-                maxlength="100"
-                autocomplete="off"
-              />
-            </div>
+              <div>
+                <label for="character-vice">Vice</label>
+                <input
+                  id="character-vice"
+                  name="vice"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
 
-            <div>
-              <label for="character-virtue">Virtue</label>
-              <input
-                id="character-virtue"
-                name="virtue"
-                type="text"
-                maxlength="100"
-                autocomplete="off"
-              />
-            </div>
+              <div>
+                <label for="character-chronicle">Chronicle</label>
+                <input
+                  id="character-chronicle"
+                  name="chronicle"
+                  type="text"
+                  maxlength="100"
+                  autocomplete="off"
+                />
+              </div>
+          </section>
 
-            <div>
-              <label for="character-vice">Vice</label>
-              <input
-                id="character-vice"
-                name="vice"
-                type="text"
-                maxlength="100"
-                autocomplete="off"
-              />
-            </div>
+          <section aria-labelledby="attributes-title">
+            <h3 id="attributes-title">Attributes</h3>
+            
+            <section aria-labelledby="mental-title">
+              <h4 id="mental-title">Mental</h4>
 
-            <div>
-              <label for="character-chronicle">Chronicle</label>
-              <input
-                id="character-chronicle"
-                name="chronicle"
-                type="text"
-                maxlength="100"
-                autocomplete="off"
-              />
-            </div>
-          </form>
-        </section>
+              <fieldset>
+                <legend>Intelligence</legend>
+                <label><input type="radio" name="intelligence" value="1" checked />1</label>
+                <label><input type="radio" name="intelligence" value="2" />2</label>
+                <label><input type="radio" name="intelligence" value="3" />3</label>
+                <label><input type="radio" name="intelligence" value="4" />4</label>
+                <label><input type="radio" name="intelligence" value="5" />5</label>
+              </fieldset>
 
-        <section aria-labelledby="attributes-title">
-          <h3 id="attributes-title">Attributes</h3>
-        </section>
+              <fieldset>
+                <legend>Wits</legend>
+                <label><input type="radio" name="wits" value="1" checked />1</label>
+                <label><input type="radio" name="wits" value="2" />2</label>
+                <label><input type="radio" name="wits" value="3" />3</label>
+                <label><input type="radio" name="wits" value="4" />4</label>
+                <label><input type="radio" name="wits" value="5" />5</label>
+              </fieldset>
 
-        <section aria-labelledby="skills-title">
-          <h3 id="skills-title">Skills</h3>
-        </section>
+              <fieldset>
+                <legend>Resolve</legend>
+                <label><input type="radio" name="resolve" value="1" checked />1</label>
+                <label> <input type="radio" name="resolve" value="2" />2</label>
+                <label> <input type="radio" name="resolve" value="3" />3</label>
+                <label> <input type="radio" name="resolve" value="4" />4</label>
+                <label> <input type="radio" name="resolve" value="5" />5</label>
+              </fieldset>
+            </section>
 
-        <section aria-labelledby="statistics-title">
-          <h3 id="statistics-title">Derived Statistics</h3>
-        </section>
+            <section aria-labelledby="physical-title">
+              <h4 id="physical-title">Physical</h4>
+
+              <fieldset>
+                <legend>Strength</legend>
+                <label><input type="radio" name="strength" value="1" checked />1</label>
+                <label><input type="radio" name="strength" value="2" />2</label>
+                <label><input type="radio" name="strength" value="3" />3</label>
+                <label><input type="radio" name="strength" value="4" />4</label>
+                <label><input type="radio" name="strength" value="5" />5</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Dexterity</legend>
+                <label><input type="radio" name="dexterity" value="1" checked />1</label>
+                <label><input type="radio" name="dexterity" value="2" />2</label>
+                <label><input type="radio" name="dexterity" value="3" />3</label>
+                <label><input type="radio" name="dexterity" value="4" />4</label>
+                <label><input type="radio" name="dexterity" value="5" />5</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Stamina</legend>
+                <label><input type="radio" name="stamina" value="1" checked />1</label>
+                <label><input type="radio" name="stamina" value="2" />2</label>
+                <label><input type="radio" name="stamina" value="3" />3</label>
+                <label><input type="radio" name="stamina" value="4" />4</label>
+                <label><input type="radio" name="stamina" value="5" />5</label>
+              </fieldset>
+            </section>
+
+            <section aria-labelledby="social-title">
+              <h4 id="social-title">Social</h4>
+
+              <fieldset>
+                <legend>Presence</legend>
+                <label><input type="radio" name="presence" value="1" checked />1</label>
+                <label><input type="radio" name="presence" value="2" />2</label>
+                <label><input type="radio" name="presence" value="3" />3</label>
+                <label><input type="radio" name="presence" value="4" />4</label>
+                <label><input type="radio" name="presence" value="5" />5</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Manipulation</legend>
+                <label><input type="radio" name="manipulation" value="1" checked />1</label>
+                <label><input type="radio" name="manipulation" value="2" />2</label>
+                <label><input type="radio" name="manipulation" value="3" />3</label>
+                <label><input type="radio" name="manipulation" value="4" />4</label>
+                <label><input type="radio" name="manipulation" value="5" />5</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Composure</legend>
+                <label><input type="radio" name="composure" value="1" checked />1</label>
+                <label><input type="radio" name="composure" value="2" />2</label>
+                <label><input type="radio" name="composure" value="3" />3</label>
+                <label><input type="radio" name="composure" value="4" />4</label>
+                <label><input type="radio" name="composure" value="5" />5</label>
+              </fieldset>
+            </section>
+          </section>
+
+          <section aria-labelledby="skills-title">
+            <h3 id="skills-title">Skills</h3>
+          </section>
+
+          <section aria-labelledby="statistics-title">
+            <h3 id="statistics-title">Derived Statistics</h3>
+          </section>
+        </form>
       </article>
 
       <aside aria-labelledby="notices-title">
