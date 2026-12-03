@@ -551,7 +551,85 @@
 
           <section aria-labelledby="statistics-title">
             <h3 id="statistics-title">Derived Statistics</h3>
-          </section>
+
+            <div>
+              <label for="character-size">Size</label>
+              <input
+                id="character-size"
+                name="size"
+                type="number"
+                min="1"
+                max="100"
+                step="1"
+                value="5"
+              />
+            </div>
+            
+            <div>
+              <label for="character-health">Maximum Health</label>
+              <output id="character-health" for="character-size">6</output>
+            </div>
+
+            <div>
+              <label for="character-willpower">Maximum Willpower</label>
+              <output id="character-willpower">2</output>
+            </div>
+
+            <div>
+              <label for="character-willpower-current">
+                Current Willpower
+              </label>
+              <input
+                id="character-willpower-current"
+                name="willpowerCurrent"
+                type="number"
+                min="0"
+                max="10"
+                step="1"
+                value="2"
+              />
+            </div>
+
+            <div>
+              <label for="character-defense">Defense</label>
+              <output id="character-defense">1</output>
+            </div>
+
+            <div>
+              <label for="character-initiative">
+                Initiative Modifier                
+              </label>
+              <output id="character-initiative">2</output>              
+            </div>
+
+            <div>
+              <label for="character-speed">Speed</label>
+              <output id="character-speed">7</output>
+            </div>
+
+            <div>
+              <span>Armor</span>
+              <dl>
+                <dt>General</dt>
+                <dd><output id="armor-general">0</output></dd>
+                <dt>Ballistic</dt>
+                <dd><output id="armor-ballistic">0</output></dd>
+              </dl>
+            </div>
+
+            <div>
+              <label for="character-integrity">Integrity</label>
+              <input
+                id="character-integrity"
+                name="integrity"
+                type="number"
+                min="0"
+                max="10"
+                step="1"
+                value="7"
+              />
+            </div>
+          </section>          
         </form>
       </article>
 
