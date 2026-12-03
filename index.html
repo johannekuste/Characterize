@@ -570,6 +570,26 @@
               <output id="character-health" for="character-size">6</output>
             </div>
 
+            <fieldset id="health-track">
+              <legend>Damage</legend>
+
+              <label for="health-box-0">Box 1</label>
+              <select id="health-box-0" name="health[0]">
+                <option value="none">Undamaged</option>
+                <option value="bashing">Bashing</option>
+                <option value="lethal">Lethal</option>
+                <option value="aggravated">Aggravated</option>
+              </select>
+
+              <label for="health-box-1">Box 2</label>
+              <select id="health-box-1" name="health[1]">
+                <option value="none">Undamaged</option>
+                <option value="bashing">Bashing</option>
+                <option value="lethal">Lethal</option>
+                <option value="aggravated">Aggravated</option>
+              </select>
+            </fieldset>
+
             <div>
               <label for="character-willpower">Maximum Willpower</label>
               <output id="character-willpower">2</output>
