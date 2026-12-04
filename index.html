@@ -780,6 +780,103 @@
               ></textarea>
             </fieldset>
           </section>
+
+          <section aria-labelledby="aspirations-title">
+            <h3 id="aspirations-title">Aspirations</h3>
+            
+            <div>
+              <label for="aspiration-0">Aspiration 1</label>
+              <input
+                id="aspiration-0"
+                name="aspirations[0]"
+                type="text"
+                maxlength="200"
+              />
+            </div>
+
+            <div>
+              <label for="aspiration-1">Aspiration 2</label>
+              <input
+                id="aspiration-1"
+                name="aspirations[1]"
+                type="text"
+                maxlength="200"
+              />
+
+            <div>
+              <label for="aspiration-2">Aspiration 3</label>
+              <input
+                id="aspiration-2"
+                name="aspirations[2]"
+                type="text"
+                maxlength="200"
+              />
+
+            </div>
+          </section>
+
+          <section aria-labelledby="conditions-title">
+            <h3 id="conditions-title">Conditions</h3>
+
+            <fieldset>
+              <legend>Condition 1</legend>
+
+              <label for="condition-0-name">Condition</label>
+              <input
+                id="condition-0-name"
+                name="condition[0].name"
+                type="text"
+                maxlength="100"
+              />
+
+              <label for="condition-0-persistent">
+                <input
+                  id="condition-0-persistent"
+                  name="condition[0].persistent"
+                  type="checkbox"
+                  value="true"
+                />
+                Persistent Condition
+              </label>
+
+              <label for="condition-0-notes">Effects and Resolution</label>
+              <textarea
+                id="condition-0-notes"
+                name="condition[0].notes"
+                rows="3"
+                maxlength="500"
+              ></textarea>
+            </fieldset>
+          </section>
+
+          <section aria-labelledby="experience-title">
+            <h3 id="experience-title">Experience</h3>
+
+            <div>
+              <label for="character-beats">Current Beats</label>
+              <input
+                id="character-beats"
+                name="characterBeats"
+                type="number"
+                min="0"
+                max="4"
+                step="1"
+                value="0"
+              />
+            </div>
+
+            <div>
+              <label for="character-experience">Available Experiences</label>
+              <input
+                id="character-experience"
+                name="characterExperience"
+                type="number"
+                min="0"
+                step="1"
+                value="0"
+              />
+            </div>
+          </section>          
         </form>
       </article>
 
@@ -792,4 +889,3 @@
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
-
