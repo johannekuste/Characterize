@@ -549,6 +549,40 @@
             </fieldset>
           </section>
 
+          <section aria-labelledby="merits-title">
+            <h3 id="merits-title">Merits</h3>
+
+            <fieldset>
+              <legend>Merit 1</legend>
+
+              <label for="merit-0-name">Merit Name</label>
+              <input
+                id="merit-0-name"
+                name="merit[0].name"
+                type="text"
+                maxlength="100"                
+              />
+
+              <label for="merit-0-rating">Rating</label>
+              <select if="merit-0-rating" name="merit[0].rating">
+                <option value="0" selected>0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+
+              <label for="merit-0-notes">Notes</label>
+              <textarea
+                id="merit-0-notes"
+                name="merit[0].notes"
+                rows="2"
+                maxlength="500"
+              ></textarea>
+            </fieldset>
+          </section>
+
           <section aria-labelledby="statistics-title">
             <h3 id="statistics-title">Derived Statistics</h3>
 
@@ -649,40 +683,6 @@
                 value="7"
               />
             </div>
-          </section>          
-
-          <section aria-labelledby="merits-title">
-            <h3 id="merits-title">Merits</h3>
-
-            <fieldset>
-              <legend>Merit 1</legend>
-
-              <label for="merit-0-name">Merit Name</label>
-              <input
-                id="merit-0-name"
-                name="merit[0].name"
-                type="text"
-                maxlength="100"                
-              />
-
-              <label for="merit-0-rating">Rating</label>
-              <select if="merit-0-rating" name="merit[0].rating">
-                <option value="0" selected>0</option>
-                <option value="1">1</option>
-                <option value="2">2</option>
-                <option value="3">3</option>
-                <option value="4">4</option>
-                <option value="5">5</option>
-              </select>
-
-              <label for="merit-0-notes">Notes</label>
-              <textarea
-                id="merit-0-notes"
-                name="merit[0].notes"
-                rows="2"
-                maxlength="500"
-              ></textarea>
-            </fieldset>
           </section>
 
           <section aria-labelledby="equipment-title">
