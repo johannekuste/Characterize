@@ -650,6 +650,136 @@
               />
             </div>
           </section>          
+
+          <section aria-labelledby="merits-title">
+            <h3 id="merits-title">Merits</h3>
+
+            <fieldset>
+              <legend>Merit 1</legend>
+
+              <label for="merit-0-name">Merit Name</label>
+              <input
+                id="merit-0-name"
+                name="merit[0].name"
+                type="text"
+                maxlength="100"                
+              />
+
+              <label for="merit-0-rating">Rating</label>
+              <select if="merit-0-rating" name="merit[0].rating">
+                <option value="0" selected>0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+
+              <label for="merit-0-notes">Notes</label>
+              <textarea
+                id="merit-0-notes"
+                name="merit[0].notes"
+                rows="2"
+                maxlength="500"
+              ></textarea>
+            </fieldset>
+          </section>
+
+          <section aria-labelledby="equipment-title">
+            <h3 id="equipment-title">Equipment</h3>
+
+            <fieldset>
+              <legend>Equipment 1</legend>
+
+              <label for="equipment-0-name">Name</label>
+              <input
+                id="equipment-0-name"
+                name="equipment[0].name"
+                type="text"
+                maxlength="100"
+              />
+
+              <label for="equipment-0-category">Category</label>
+              <select
+                id="equipment-0-category"
+                name="equipment[0].category"
+              >
+                <option value="">Select category</option>
+                <option value="general">General</option>
+                <option value="weapon">Weapon</option>
+                <option value="armor">Armor</option>
+              </select>
+
+              <label for="equipment-0-quantity">Quantity</label>
+              <input
+                id="equipment-0-quantity"
+                name="equipment[0].quantity"
+                type="number"
+                min="1"
+                step="1"
+                value="1"
+              />
+
+              <label for="equipment-0-notes">Notes</label>
+              <textarea
+                id="equipment-0-notes"
+                name="equipment[0].notes"
+                rows="2"
+                maxlength="200"
+              ></textarea>
+            </fieldset>
+          </section>
+
+          <section aria-labelledby="weapons-title">
+            <h3 id="weapons-title">Weapons</h3>
+
+            <fieldset>
+              <legend>Weapon 1</legend>
+
+              <label for="weapon-0-name">Weapon</label>
+              <input
+                id="weapon-0-name"
+                name="weapon[0].name"
+                type="text"
+                maxlength="100"
+              />
+
+              <label for="weapon-0-damage">Damage Modifier</label>
+              <input
+                id="weapon-0-damage"
+                name="weapon[0].damage"
+                type="number"
+                step="1"
+                value="0"
+              />
+
+              <label for="weapon-0-initiative">Initiative Modifier</label>
+              <input
+                id="weapon-0-initiative"
+                name="weapon[0].initiative"
+                type="number"
+                step="1"
+                value="0"
+              />
+
+              <label for="weapon-0-strength">Minimum Strength</label>
+              <input
+                id="weapon-0-strength"
+                name="weapon[0].strength"
+                type="number"
+                step="1"
+                value="0"
+              />
+
+              <label for="weapon-0-notes">Notes</label>
+              <textarea
+                id="weapon-0-notes"
+                name="weapon[0].notes"
+                rows="2"
+                maxlength="500"
+              ></textarea>
+            </fieldset>
+          </section>
         </form>
       </article>
 
