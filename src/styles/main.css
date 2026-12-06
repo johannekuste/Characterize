@@ -1,7 +1,50 @@
+/* Globals */
+
 :root {
   font-family: system-ui, sens-serif;
+  line-height: 1.5;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
+  min-width:320px;
+}
+
+/* Form consistency styling */
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+textarea {
+  max-width: 150px;
+}
+
+/* Responsive content */
+
+img,
+svg {
+  max-width: 100%;
+}
+
+/* Accessibility features */
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }
