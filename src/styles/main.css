@@ -229,3 +229,53 @@ label + textarea {
     grid-column: 1 / -1;
   }
 }
+
+/* Dot fill prototype */
+
+.rating-row--dots .rating-options {
+ gap: var(--space-2); 
+}
+
+.rating-row--dots label {
+  position: relative;
+  cursor: pointer;
+}
+
+.rating-row-dots input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.rating-dot {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+}
+
+/* Dot filling logic */
+
+.rating-options:has(input[value="1"]:checked) 
+  label:nth-child(-n+1) .rating-dot,
+.rating-options:has(input[value="2"]:checked) 
+  label:nth-child(-n+2) .rating-dot,
+.rating-options:has(input[value="3"]:checked) 
+  label:nth-child(-n+3) .rating-dot,
+.rating-options:has(input[value="4"]:checked) 
+  label:nth-child(-n+4) .rating-dot,
+.rating-options:has(input[value="5"]:checked) 
+  label:nth-child(-n+5) .rating-dot {
+    background: currentColor;
+  }
+
+/* Visible keyboard focus for radio button fill */
+
+.rating-row--dots label:has(input:focus-visible)
+  .rating-dot {
+    outline: 1px solid currentColor;
+    outline-offset: 2px;
+  }
