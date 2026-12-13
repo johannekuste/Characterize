@@ -118,26 +118,14 @@ main {
   background: var(--color-surface);
 }
 
-/* Mobile */
-
-@container (min-width: 720px) {
-  .rating-section {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .rating-section > h3 {
-    grid-column: 1 / -1;
-  }
-}
-
 /* Widescreen */
-
+/* 
 @media (min-width: 900px) {
   main {
     grid-template-columns:
       minmax(0, 3fr) minmax(240px, 1fr);
   }
-}
+} */
 
 /* Form controls */
 
@@ -196,7 +184,25 @@ label + textarea {
 
 .rating-section {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
+}
+
+.rating-section > h3 {
+  grid-column: 1 / -1;
+}
+
+/* Mobile */
+@container (min-width: 420px) {
+  .rating-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@container (min-width: 640px) {
+  .rating-section {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .rating-group {
@@ -280,13 +286,13 @@ label + textarea {
   font-size: 0.75rem;
   line-height: 1;
   white-space: nowrap;
-  transform: translate(-0.30rem, -0.50rem);
+  transform: translate(-0.2rem, -0.00rem);
   text-transform:uppercase;
 }
 
-.rating-rows--dots .rating-options {
+.rating-row--dots .rating-options {
   display: flex;
-  justify-content: center;
+  justify-content: right;
   flex-wrap: nowrap;
   gap: 0.2rem;
   width: 100%;
