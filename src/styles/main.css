@@ -105,6 +105,10 @@ main {
  padding: var(--space-4);
 }
 
+.character-sheet {
+  container-type: inline-size;
+}
+
 .character-sheet,
 .app-notices {
   min-width: 0;
@@ -112,6 +116,18 @@ main {
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   background: var(--color-surface);
+}
+
+/* Mobile */
+
+@container (min-width: 720px) {
+  .rating-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rating-section > h3 {
+    grid-column: 1 / -1;
+  }
 }
 
 /* Widescreen */
@@ -124,6 +140,7 @@ main {
 }
 
 /* Form controls */
+
 input,
 select,
 textarea { 
@@ -209,31 +226,77 @@ label + textarea {
   font-weight: 500;
 }
 
-.rating-options {
+/* .rating-options {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: var(--space-2); 
-}
+} */
 
 .rating-row input[type="radio"] {
   margin: 0;
 }
 
-@media (min-width: 700px) {
-  .rating-section {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .rating-section > h3 {
-    grid-column: 1 / -1;
-  }
+.rating-row .rating-options {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items:center;
+  flex-shrink: 0;
+  gap: var(--space-1);
 }
 
 /* Dot fill prototype */
 
+.rating-row--dots {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* ORIGINAL
+.rating-row--dots legend {
+  float: left;
+  width: 7rem;
+  padding: 0;
+  font-weight: 500;
+}
+
 .rating-row--dots .rating-options {
- gap: var(--space-2); 
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2); 
+}*/
+
+/* PROTOTYPE */
+.rating-row--dots legend {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: 100%;
+  padding-inline: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translate(-0.30rem, -0.50rem);
+  text-transform:uppercase;
+}
+
+.rating-rows--dots .rating-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 0.2rem;
+  width: 100%;
+}
+
+.rating-row--dots input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }
 
 .rating-row--dots label {
@@ -241,15 +304,9 @@ label + textarea {
   cursor: pointer;
 }
 
-.rating-row-dots input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-}
-
 .rating-dot {
-  display: block;
+  display: grid;
+  place-content: center;
   width: 1rem;
   height: 1rem;
   border: 1px solid currentColor;
@@ -260,15 +317,15 @@ label + textarea {
 /* Dot filling logic */
 
 .rating-options:has(input[value="1"]:checked) 
-  label:nth-child(-n+1) .rating-dot,
+  label:nth-child(-n+1 of :not(.rating-zero)) .rating-dot,
 .rating-options:has(input[value="2"]:checked) 
-  label:nth-child(-n+2) .rating-dot,
+  label:nth-child(-n+2 of :not(.rating-zero)) .rating-dot,
 .rating-options:has(input[value="3"]:checked) 
-  label:nth-child(-n+3) .rating-dot,
+  label:nth-child(-n+3 of :not(.rating-zero)) .rating-dot,
 .rating-options:has(input[value="4"]:checked) 
-  label:nth-child(-n+4) .rating-dot,
+  label:nth-child(-n+4 of :not(.rating-zero)) .rating-dot,
 .rating-options:has(input[value="5"]:checked) 
-  label:nth-child(-n+5) .rating-dot {
+  label:nth-child(-n+5 of :not(.rating-zero)) .rating-dot {
     background: currentColor;
   }
 
@@ -279,3 +336,27 @@ label + textarea {
     outline: 1px solid currentColor;
     outline-offset: 2px;
   }
+
+/* Zero-rating controls for skills */
+
+.rating-zero {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+} 
+
+.rating-zero:has(input:checked) {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-background);
+}
+
+.rating-zero:has(input:focus-visible) {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Filled dots restriction */
+
