@@ -1,7 +1,437 @@
+/* Variables and reset */
+
 :root {
-  font-family: system-ui, sens-serif;
+  /* typeface */
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+
+  /* colors */
+  color-scheme: light;
+  --color-text: #242424;
+  --color-background: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-border: #cccccc;
+  --color-accent: #444444;
+
+  /* spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  /* layout */
+  --content-max: 1200px;
+  --radius: 4px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
+  min-width:320px;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+p {
+  margin-block: var(--space-2);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+/* Base tipography and accessibility */
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Responsive content */
+
+img,
+svg {
+  max-width: 100%;
+}
+
+/* Application layout */
+
+.app-header {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+main {
+ display: grid;
+ grid-template-columns: minmax(0, 1fr);
+ gap: var(--space-4);
+ width: min(100%, var(--content-max));
+ margin-inline: auto;
+ padding: var(--space-4);
+}
+
+.character-sheet,
+.app-notices {
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+/* Form controls */
+
+input,
+select,
+textarea { 
+  max-width: 100%;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+
+label {
+  cursor: pointer;
+}
+
+form > section {
+  margin-block: var(--space-6);
+}
+
+fieldset {
+  margin-block: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+
+label {
+  line-height: 1.4;
+}
+
+label + input,
+label + select,
+label + textarea {
+  margin-top: var(--space-1);
+}
+
+/* Identity layout */
+
+section[aria-labelledby="identity-title"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+section[aria-labelledby="identity-title"] > h3 {
+  grid-column: 1 / -1;
+}
+
+.identity-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+/* Attributs and skills */
+
+.rating-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.rating-section > h3 {
+  grid-column: 1 / -1;
+}
+
+.rating-group {
+  min-width: 0;
+}
+
+.rating-group > h4 {
+  margin-block: var(--space-2);
+}
+
+/* Individual rating blocks */
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-width: 0;
+  margin-block: var(--space-2);
+  padding: var(--space-2);
+}
+
+/* Ensure legend is sitting next to controls */
+
+.rating-row legend {
+  padding: 0 var(--space-1);
+  font-weight: 500;
+}
+
+.rating-row input[type="radio"] {
+  margin: 0;
+}
+
+.rating-row .rating-options {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items:center;
+  flex-shrink: 0;
+  gap: var(--space-1);
+}
+
+/* Dot controls and selection states*/
+
+.rating-row--dots {
+  position: relative;
+  display: grid;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.rating-row--dots legend {
+  position: absolute;
+  top: 25%;
+  left: 3px;
+  max-width: 100%;
+  padding-inline: 0.25rem;
+  font-size: 1rem;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translate(-0.2rem, -0.00rem);
+}
+
+.rating-row--dots .rating-options {
+  display: flex;
+  justify-content: right;
+  flex-wrap: nowrap;
+  gap: 0.2rem;
+  width: 100%;
+}
+
+.rating-row--dots input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.rating-row--dots label {
+  position: relative;
+  cursor: pointer;
+}
+
+.rating-dot {
+  display: grid;
+  place-content: center;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+}
+
+/* Dot filling logic */
+
+.rating-options:has(input[value="1"]:checked) 
+  label:nth-child(-n+1 of :not(.rating-zero)) .rating-dot,
+.rating-options:has(input[value="2"]:checked) 
+  label:nth-child(-n+2 of :not(.rating-zero)) .rating-dot,
+.rating-options:has(input[value="3"]:checked) 
+  label:nth-child(-n+3 of :not(.rating-zero)) .rating-dot,
+.rating-options:has(input[value="4"]:checked) 
+  label:nth-child(-n+4 of :not(.rating-zero)) .rating-dot,
+.rating-options:has(input[value="5"]:checked) 
+  label:nth-child(-n+5 of :not(.rating-zero)) .rating-dot {
+    background: currentColor;
+  }
+
+/* Visible keyboard focus for radio button fill */
+
+.rating-row--dots label:has(input:focus-visible)
+  .rating-dot {
+    outline: 1px solid currentColor;
+    outline-offset: 2px;
+  }
+
+/* Zero-rating controls for skills */
+/* 
+.rating-zero {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+} 
+
+.rating-zero:has(input:checked) {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-background);
+}
+
+.rating-zero:has(input:focus-visible) {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+} */
+
+/* Responsive media queries */
+@media (min-width:600px) {
+  .rating-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  section[aria-labelledby="identity-title"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width:1024px) {
+  .rating-section {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  
+  section[aria-labelledby="identity-title"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Print styling parameter */
+
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 12mm;
+  }
+
+  body {
+    min-width: 0;
+    background: white;
+    color: black;
+    font-size: 10pt;
+  }
+
+  .app-header,
+  .app-notices {
+    display: none;
+  }
+
+  main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .character-sheet {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: white;
+  }
+
+  /* Form visuals */
+  input:not([type="radio"]):not([type="checkbox"]),
+  select,
+  textarea {
+    border: 0;
+    border-bottom: 1px solid #999;
+    border-radius: 0;
+    background: transparent;
+    padding: 0.15rem 0;
+    box-shadow: none;
+    color: black;
+  }
+
+  textarea {
+    resize: none;
+    min-height: 0;
+  }
+
+  /* Keep logical groups together */
+
+  fieldset,
+  .identity-block,
+  .rating-row {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+
+  /* Preserve traditional 3-column layout */
+
+  .rating-section {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .rating-section > h3 {
+    grid-column: 1 / -1;
+  }
+
+  section[aria-labelledby="identity-title"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Preserve dot marks */
+
+  .rating-dot {
+    border-color: black;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .rating-row--dots legend {
+    font-size: 9pt;
+  }
 }

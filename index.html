@@ -28,425 +28,523 @@
         <form id="character-form">
           <section aria-labelledby="identity-title">
             <h3 id="identity-title">Identity</h3>
-              <div>
-                <label for="character-name">Name</label>
-                <input
-                  id="character-name"
-                  name="characterName"
-                  type="text"
-                  maxlength="100"
-                  autocomplete="off"
-                >
+              <div class="identity-block">
+                <div>
+                  <label for="character-name">Name</label>
+                  <input
+                    id="character-name"
+                    name="characterName"
+                    type="text"
+                    maxlength="100"
+                    autocomplete="off"
+                  >
+                </div>
+
+                <div>
+                  <label for="character-player">Player</label>
+                  <input
+                    id="character-player"
+                    name="player"
+                    type="text"
+                    maxlength="100"
+                    autocomplete="off"
+                  >
+                </div>
               </div>
 
-              <div>
-                <label for="character-player">Player</label>
-                <input
-                  id="character-player"
-                  name="player"
-                  type="text"
-                  maxlength="100"
-                  autocomplete="off"
-                >
+              <div class="identity-block">
+                <div>
+                  <label for="character-virtue">Virtue</label>
+                  <input
+                    id="character-virtue"
+                    name="virtue"
+                    type="text"
+                    maxlength="100"
+                    autocomplete="off"
+                  >
+                </div>
+
+                <div>
+                  <label for="character-vice">Vice</label>
+                  <input
+                    id="character-vice"
+                    name="vice"
+                    type="text"
+                    maxlength="100"
+                    autocomplete="off"
+                  >
+                </div>
               </div>
 
-              <div>
-                <label for="character-concept">Concept</label>
-                <input
-                  id="character-concept"
-                  name="concept"
-                  type="text"
-                  maxlength="100"
-                  autocomplete="off"
-                >
-              </div>
-
-              <div>
-                <label for="character-virtue">Virtue</label>
-                <input
-                  id="character-virtue"
-                  name="virtue"
-                  type="text"
-                  maxlength="100"
-                  autocomplete="off"
-                >
-              </div>
-
-              <div>
-                <label for="character-vice">Vice</label>
-                <input
-                  id="character-vice"
-                  name="vice"
-                  type="text"
-                  maxlength="100"
-                  autocomplete="off"
-                >
-              </div>
-
-              <div>
-                <label for="character-chronicle">Chronicle</label>
-                <input
-                  id="character-chronicle"
-                  name="chronicle"
-                  type="text"
-                  maxlength="100"
-                  autocomplete="off"
-                >
+              <div class="identity-block">
+                <div>
+                  <label for="character-concept">Concept</label>
+                  <input
+                    id="character-concept"
+                    name="concept"
+                    type="text"
+                    maxlength="100"
+                    autocomplete="off"
+                  >
+                </div>
+                
+                <div>
+                  <label for="character-chronicle">Chronicle</label>
+                  <input
+                    id="character-chronicle"
+                    name="chronicle"
+                    type="text"
+                    maxlength="100"
+                    autocomplete="off"
+                  >
+                </div>
               </div>
           </section>
 
-          <section aria-labelledby="attributes-title">
+          <section class="rating-section" aria-labelledby="attributes-title">
             <h3 id="attributes-title">Attributes</h3>
             
-            <section aria-labelledby="mental-title">
+            <section class="rating-group" aria-labelledby="mental-title">
               <h4 id="mental-title">Mental</h4>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Intelligence</legend>
-                <label><input type="radio" name="intelligence" value="1" checked>1</label>
-                <label><input type="radio" name="intelligence" value="2">2</label>
-                <label><input type="radio" name="intelligence" value="3">3</label>
-                <label><input type="radio" name="intelligence" value="4">4</label>
-                <label><input type="radio" name="intelligence" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="intelligence" value="1" aria-label="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="intelligence" value="2" aria-label="2">
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="intelligence" value="3" aria-label="3">
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="intelligence" value="4" aria-label="4">
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="intelligence" value="5" aria-label="5">
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                </div> 
               </fieldset>
 
-              <fieldset>
-                <legend>Wits</legend>
-                <label><input type="radio" name="wits" value="1" checked>1</label>
-                <label><input type="radio" name="wits" value="2">2</label>
-                <label><input type="radio" name="wits" value="3">3</label>
-                <label><input type="radio" name="wits" value="4">4</label>
-                <label><input type="radio" name="wits" value="5">5</label>
+              <fieldset class="rating-row rating-row--dots">
+                <legend>Wits</legend>          
+                <div class="rating-options">
+                  <label><input type="radio" name="wits" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="wits" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="wits" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="wits" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="wits" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Resolve</legend>
-                <label><input type="radio" name="resolve" value="1" checked>1</label>
-                <label><input type="radio" name="resolve" value="2">2</label>
-                <label><input type="radio" name="resolve" value="3">3</label>
-                <label><input type="radio" name="resolve" value="4">4</label>
-                <label><input type="radio" name="resolve" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="resolve" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="resolve" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="resolve" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="resolve" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="resolve" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
             </section>
 
-            <section aria-labelledby="physical-title">
+            <section class="rating-group" aria-labelledby="physical-title">
               <h4 id="physical-title">Physical</h4>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Strength</legend>
-                <label><input type="radio" name="strength" value="1" checked>1</label>
-                <label><input type="radio" name="strength" value="2">2</label>
-                <label><input type="radio" name="strength" value="3">3</label>
-                <label><input type="radio" name="strength" value="4">4</label>
-                <label><input type="radio" name="strength" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="strength" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="strength" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="strength" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="strength" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="strength" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Dexterity</legend>
-                <label><input type="radio" name="dexterity" value="1" checked>1</label>
-                <label><input type="radio" name="dexterity" value="2">2</label>
-                <label><input type="radio" name="dexterity" value="3">3</label>
-                <label><input type="radio" name="dexterity" value="4">4</label>
-                <label><input type="radio" name="dexterity" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="dexterity" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="dexterity" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="dexterity" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="dexterity" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="dexterity" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Stamina</legend>
-                <label><input type="radio" name="stamina" value="1" checked>1</label>
-                <label><input type="radio" name="stamina" value="2">2</label>
-                <label><input type="radio" name="stamina" value="3">3</label>
-                <label><input type="radio" name="stamina" value="4">4</label>
-                <label><input type="radio" name="stamina" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="stamina" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="stamina" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stamina" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stamina" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stamina" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
             </section>
 
-            <section aria-labelledby="social-title">
+            <section class="rating-group" aria-labelledby="social-title">
               <h4 id="social-title">Social</h4>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Presence</legend>
-                <label><input type="radio" name="presence" value="1" checked>1</label>
-                <label><input type="radio" name="presence" value="2">2</label>
-                <label><input type="radio" name="presence" value="3">3</label>
-                <label><input type="radio" name="presence" value="4">4</label>
-                <label><input type="radio" name="presence" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="presence" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="presence" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="presence" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="presence" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="presence" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Manipulation</legend>
-                <label><input type="radio" name="manipulation" value="1" checked>1</label>
-                <label><input type="radio" name="manipulation" value="2">2</label>
-                <label><input type="radio" name="manipulation" value="3">3</label>
-                <label><input type="radio" name="manipulation" value="4">4</label>
-                <label><input type="radio" name="manipulation" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="manipulation" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="manipulation" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="manipulation" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="manipulation" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="manipulation" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Composure</legend>
-                <label><input type="radio" name="composure" value="1" checked>1</label>
-                <label><input type="radio" name="composure" value="2">2</label>
-                <label><input type="radio" name="composure" value="3">3</label>
-                <label><input type="radio" name="composure" value="4">4</label>
-                <label><input type="radio" name="composure" value="5">5</label>
+                <div class="rating-options">
+                  <label><input type="radio" name="composure" value="1" checked>
+                    <span class="rating-dot" aria-hidden="true"></span>
+                  </label>
+                  <label><input type="radio" name="composure" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="composure" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="composure" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="composure" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
             </section>
           </section>
 
-          <section aria-labelledby="skills-title">
+          <section class="rating-section" aria-labelledby="skills-title">
             <h3 id="skills-title">Skills</h3>
 
-            <section aria-labelledby="mental-skills-title">
+            <section class="rating-group" aria-labelledby="mental-skills-title">
               <h4 id="mental-skills-title">Mental Skills</h4>
               <p class="skill-penalty">(-3 unskilled)</p>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Academics</legend>
-                <label><input type="radio" name="academics" value="0" checked>0</label>
-                <label><input type="radio" name="academics" value="1">1</label>
-                <label><input type="radio" name="academics" value="2">2</label>
-                <label><input type="radio" name="academics" value="3">3</label>
-                <label><input type="radio" name="academics" value="4">4</label>
-                <label><input type="radio" name="academics" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="academics" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="academics" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="academics" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="academics" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="academics" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="academics" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Computer</legend>
-                <label><input type="radio" name="computer" value="0" checked>0</label>
-                <label><input type="radio" name="computer" value="1">1</label>
-                <label><input type="radio" name="computer" value="2">2</label>
-                <label><input type="radio" name="computer" value="3">3</label>
-                <label><input type="radio" name="computer" value="4">4</label>
-                <label><input type="radio" name="computer" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="computer" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="computer" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="computer" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="computer" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="computer" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="computer" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Crafts</legend>
-                <label><input type="radio" name="crafts" value="0" checked>0</label>
-                <label><input type="radio" name="crafts" value="1">1</label>
-                <label><input type="radio" name="crafts" value="2">2</label>
-                <label><input type="radio" name="crafts" value="3">3</label>
-                <label><input type="radio" name="crafts" value="4">4</label>
-                <label><input type="radio" name="crafts" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="crafts" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="crafts" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="crafts" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="crafts" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="crafts" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="crafts" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Investigation</legend>
-                <label><input type="radio" name="investigation" value="0" checked>0</label>
-                <label><input type="radio" name="investigation" value="1">1</label>
-                <label><input type="radio" name="investigation" value="2">2</label>
-                <label><input type="radio" name="investigation" value="3">3</label>
-                <label><input type="radio" name="investigation" value="4">4</label>
-                <label><input type="radio" name="investigation" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="investigation" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="investigation" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="investigation" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="investigation" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="investigation" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="investigation" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Medicine</legend>
-                <label><input type="radio" name="medicine" value="0" checked>0</label>
-                <label><input type="radio" name="medicine" value="1">1</label>
-                <label><input type="radio" name="medicine" value="2">2</label>
-                <label><input type="radio" name="medicine" value="3">3</label>
-                <label><input type="radio" name="medicine" value="4">4</label>
-                <label><input type="radio" name="medicine" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="medicine" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="medicine" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="medicine" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="medicine" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="medicine" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="medicine" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Occult</legend>
-                <label><input type="radio" name="occult" value="0" checked>0</label>
-                <label><input type="radio" name="occult" value="1">1</label>
-                <label><input type="radio" name="occult" value="2">2</label>
-                <label><input type="radio" name="occult" value="3">3</label>
-                <label><input type="radio" name="occult" value="4">4</label>
-                <label><input type="radio" name="occult" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="occult" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="occult" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="occult" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="occult" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="occult" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="occult" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Politics</legend>
-                <label><input type="radio" name="politics" value="0" checked>0</label>
-                <label><input type="radio" name="politics" value="1">1</label>
-                <label><input type="radio" name="politics" value="2">2</label>
-                <label><input type="radio" name="politics" value="3">3</label>
-                <label><input type="radio" name="politics" value="4">4</label>
-                <label><input type="radio" name="politics" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="politics" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="politics" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="politics" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="politics" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="politics" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="politics" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Science</legend>
-                <label><input type="radio" name="science" value="0" checked>0</label>
-                <label><input type="radio" name="science" value="1">1</label>
-                <label><input type="radio" name="science" value="2">2</label>
-                <label><input type="radio" name="science" value="3">3</label>
-                <label><input type="radio" name="science" value="4">4</label>
-                <label><input type="radio" name="science" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="science" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="science" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="science" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="science" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="science" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="science" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
             </section>
 
-            <section aria-labelledby="physical-skills-title">
+            <section class="rating-group" aria-labelledby="physical-skills-title">
               <h4 id="physical-skills-title">Physical Skills</h4>
               <p class="skill-penalty">(-1 unskilled)</p>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Athletics</legend>
-                <label><input type="radio" name="athletics" value="0" checked>0</label>
-                <label><input type="radio" name="athletics" value="1">1</label>
-                <label><input type="radio" name="athletics" value="2">2</label>
-                <label><input type="radio" name="athletics" value="3">3</label>
-                <label><input type="radio" name="athletics" value="4">4</label>
-                <label><input type="radio" name="athletics" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="athletics" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="athletics" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="athletics" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="athletics" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="athletics" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Brawl</legend>
-                <label><input type="radio" name="brawl" value="0" checked>0</label>
-                <label><input type="radio" name="brawl" value="1">1</label>
-                <label><input type="radio" name="brawl" value="2">2</label>
-                <label><input type="radio" name="brawl" value="3">3</label>
-                <label><input type="radio" name="brawl" value="4">4</label>
-                <label><input type="radio" name="brawl" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="brawl" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="brawl" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="brawl" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="brawl" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="brawl" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Drive</legend>
-                <label><input type="radio" name="drive" value="0" checked>0</label>
-                <label><input type="radio" name="drive" value="1">1</label>
-                <label><input type="radio" name="drive" value="2">2</label>
-                <label><input type="radio" name="drive" value="3">3</label>
-                <label><input type="radio" name="drive" value="4">4</label>
-                <label><input type="radio" name="drive" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="drive" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="drive" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="drive" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="drive" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="drive" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="drive" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Firearms</legend>
-                <label><input type="radio" name="firearms" value="0" checked>0</label>
-                <label><input type="radio" name="firearms" value="1">1</label>
-                <label><input type="radio" name="firearms" value="2">2</label>
-                <label><input type="radio" name="firearms" value="3">3</label>
-                <label><input type="radio" name="firearms" value="4">4</label>
-                <label><input type="radio" name="firearms" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="firearms" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="firearms" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="firearms" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="firearms" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="firearms" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Larceny</legend>
-                <label><input type="radio" name="larceny" value="0" checked>0</label>
-                <label><input type="radio" name="larceny" value="1">1</label>
-                <label><input type="radio" name="larceny" value="2">2</label>
-                <label><input type="radio" name="larceny" value="3">3</label>
-                <label><input type="radio" name="larceny" value="4">4</label>
-                <label><input type="radio" name="larceny" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="larceny" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="larceny" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="larceny" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="larceny" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="larceny" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Stealth</legend>
-                <label><input type="radio" name="stealth" value="0" checked>0</label>
-                <label><input type="radio" name="stealth" value="1">1</label>
-                <label><input type="radio" name="stealth" value="2">2</label>
-                <label><input type="radio" name="stealth" value="3">3</label>
-                <label><input type="radio" name="stealth" value="4">4</label>
-                <label><input type="radio" name="stealth" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="stealth" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stealth" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stealth" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stealth" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stealth" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="stealth" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Survival</legend>
-                <label><input type="radio" name="survival" value="0" checked>0</label>
-                <label><input type="radio" name="survival" value="1">1</label>
-                <label><input type="radio" name="survival" value="2">2</label>
-                <label><input type="radio" name="survival" value="3">3</label>
-                <label><input type="radio" name="survival" value="4">4</label>
-                <label><input type="radio" name="survival" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="survival" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="survival" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="survival" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="survival" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="survival" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="survival" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
               
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Weaponry</legend>
-                <label><input type="radio" name="weaponry" value="0" checked>0</label>
-                <label><input type="radio" name="weaponry" value="1">1</label>
-                <label><input type="radio" name="weaponry" value="2">2</label>
-                <label><input type="radio" name="weaponry" value="3">3</label>
-                <label><input type="radio" name="weaponry" value="4">4</label>
-                <label><input type="radio" name="weaponry" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="weaponry" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="weaponry" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="weaponry" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="weaponry" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="weaponry" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="weaponry" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
             </section>
 
-            <section aria-labelledby="social-skills-title">
+            <section class="rating-group" aria-labelledby="social-skills-title">
               <h4 id="social-skills-title">Social Skills</h4>
               <p class="skill-penalty">(-1 unskilled)</p>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Animal Ken</legend>
-                <label><input type="radio" name="animalKen" value="0" checked>0</label>
-                <label><input type="radio" name="animalKen" value="1">1</label>
-                <label><input type="radio" name="animalKen" value="2">2</label>
-                <label><input type="radio" name="animalKen" value="3">3</label>
-                <label><input type="radio" name="animalKen" value="4">4</label>
-                <label><input type="radio" name="animalKen" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="animalKen" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="animalKen" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="animalKen" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="animalKen" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="animalKen" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="animalKen" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Empathy</legend>
-                <label><input type="radio" name="empathy" value="0" checked>0</label>
-                <label><input type="radio" name="empathy" value="1">1</label>
-                <label><input type="radio" name="empathy" value="2">2</label>
-                <label><input type="radio" name="empathy" value="3">3</label>
-                <label><input type="radio" name="empathy" value="4">4</label>
-                <label><input type="radio" name="empathy" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="empathy" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="empathy" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="empathy" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="empathy" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="empathy" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="empathy" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Expression</legend>
-                <label><input type="radio" name="expression" value="0" checked>0</label>
-                <label><input type="radio" name="expression" value="1">1</label>
-                <label><input type="radio" name="expression" value="2">2</label>
-                <label><input type="radio" name="expression" value="3">3</label>
-                <label><input type="radio" name="expression" value="4">4</label>
-                <label><input type="radio" name="expression" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="expression" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="expression" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="expression" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="expression" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="expression" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="expression" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Intimidation</legend>
-                <label><input type="radio" name="intimidation" value="0" checked>0</label>
-                <label><input type="radio" name="intimidation" value="1">1</label>
-                <label><input type="radio" name="intimidation" value="2">2</label>
-                <label><input type="radio" name="intimidation" value="3">3</label>
-                <label><input type="radio" name="intimidation" value="4">4</label>
-                <label><input type="radio" name="intimidation" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="intimidation" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="intimidation" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="intimidation" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="intimidation" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="intimidation" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="intimidation" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Persuasion</legend>
-                <label><input type="radio" name="persuasion" value="0" checked>0</label>
-                <label><input type="radio" name="persuasion" value="1">1</label>
-                <label><input type="radio" name="persuasion" value="2">2</label>
-                <label><input type="radio" name="persuasion" value="3">3</label>
-                <label><input type="radio" name="persuasion" value="4">4</label>
-                <label><input type="radio" name="persuasion" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="persuasion" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="persuasion" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="persuasion" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="persuasion" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="persuasion" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="persuasion" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Socialize</legend>
-                <label><input type="radio" name="socialize" value="0" checked>0</label>
-                <label><input type="radio" name="socialize" value="1">1</label>
-                <label><input type="radio" name="socialize" value="2">2</label>
-                <label><input type="radio" name="socialize" value="3">3</label>
-                <label><input type="radio" name="socialize" value="4">4</label>
-                <label><input type="radio" name="socialize" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="socialize" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="socialize" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="socialize" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="socialize" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="socialize" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="socialize" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Streetwise</legend>
-                <label><input type="radio" name="streetwise" value="0" checked>0</label>
-                <label><input type="radio" name="streetwise" value="1">1</label>
-                <label><input type="radio" name="streetwise" value="2">2</label>
-                <label><input type="radio" name="streetwise" value="3">3</label>
-                <label><input type="radio" name="streetwise" value="4">4</label>
-                <label><input type="radio" name="streetwise" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="streetwise" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="streetwise" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="streetwise" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="streetwise" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="streetwise" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="streetwise" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
 
-              <fieldset>
+              <fieldset class="rating-row rating-row--dots">
                 <legend>Subterfuge</legend>
-                <label><input type="radio" name="subterfuge" value="0" checked>0</label>
-                <label><input type="radio" name="subterfuge" value="1">1</label>
-                <label><input type="radio" name="subterfuge" value="2">2</label>
-                <label><input type="radio" name="subterfuge" value="3">3</label>
-                <label><input type="radio" name="subterfuge" value="4">4</label>
-                <label><input type="radio" name="subterfuge" value="5">5</label>
+                <div class="rating-options">
+                  <label class="rating-zero"><input type="radio" name="subterfuge" value="0"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="subterfuge" value="1"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="subterfuge" value="2"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="subterfuge" value="3"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="subterfuge" value="4"><span class="rating-dot" aria-hidden="true"></span></label>
+                  <label><input type="radio" name="subterfuge" value="5"><span class="rating-dot" aria-hidden="true"></span></label>
+                </div>
               </fieldset>
             </section>
           </section>
