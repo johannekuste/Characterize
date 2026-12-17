@@ -348,3 +348,82 @@ section[aria-labelledby="identity-title"] > h3 {
   outline-offset: 3px;
 }
 
+/* Print styling parameter */
+
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 12mm;
+  }
+
+  body {
+    min-width: 0;
+    background: white;
+    color: black;
+    font-size: 10pt;
+  }
+
+  .app-header,
+  .app-notices {
+    display: none;
+  }
+
+  main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .character-sheet {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: white;
+  }
+
+  /* Form visuals */
+  input:not([type="radio"]):not([type="checkbox"]),
+  select,
+  textarea {
+    border: 0;
+    border-bottom: 1px solid #999;
+    border-radius: 0;
+    background: transparent;
+    padding: 0.15rem 0;
+    box-shadow: none;
+    color: black;
+  }
+
+  textarea {
+    resize: none;
+    min-height: 0;
+  }
+
+  /* Keep logical groups together */
+  fieldset,
+  .identity-block,
+  .rating-row {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+
+  /* Preserve dot marks */
+
+  .rating-dot {
+    border-color: black;
+    print-color-adjust: exact;
+    --webkit-print-color-adjust: exact;
+  }
+
+  .rating-row--dots legend {
+    font-size: 9pt;
+  }
+}
