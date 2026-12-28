@@ -26,4 +26,60 @@ describe('readCharacterForm', () => {
         expect(character.attributes.strength).toBe(1);
         expect(character.skills.athletics).toBe(0);
     });
+
+    it('Reads selected Attribute and Skill dots', () => {
+        const form = document.createElement('form');
+
+        form.innerHTML = `
+            <input
+                type="radio"
+                name="attributes.strength"
+                value="4"
+                checked
+            >
+            <input
+                type="radio"
+                name="skills.athletics"
+                value="3"
+                checked
+            >
+        `;
+
+        const character = readCharacterForm(form);
+
+        expect(character.attributes.strength).toBe(4)
+        expect(character.skills.athletics).toBe(3)
+    });
+
+    it('Retains defaults when no dots are selected', () => {
+        const form = document.createElement('form');
+        const character = readCharacterForm(form);
+
+        expect(character.attributes.strength).toBe(1);
+        expect(character.skills.athletics).toBe(0);
+    });
+
+    it('Rejects invalid ratings', () => {
+        const form = document.createElement('form');
+
+        form.innerHTML = `
+            <input
+                type="radio"
+                name="attributes.strength"
+                value="0"
+                checked
+            >
+            <input
+                type="radio"
+                name="skills.athletics"
+                value="6"
+                checked
+            >
+        `;
+
+        const character = readCharacterForm(form);
+
+        expect(character.attributes.strength).toBe(1);
+        expect(character.skills.athletics).toBe(0);
+    });
 });
